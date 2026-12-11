@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Performance Lab ASD</title>
+<meta name="claude:search" content="Sito istituzionale di un'associazione sportiva dilettantistica con sede sociale a Torino e sede operativa nel Canavese, attiva in tutta Italia. Presenta chi è l'associazione, la preparazione atletica specifica, i corsi di guida motociclistica, il camp estivo per ragazzi, le discipline, come associarsi, il consiglio direttivo e i contatti. Stile moderno e colorato su blu, con un'illustrazione statica di montagne, pista e atleti; simile al sito di una società sportiva.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sportivo, energico, chiaro; un club che fa sul serio ma accoglie tutti
+   IDEA: la pista di atletica ai piedi delle montagne del Canavese
+   PICTURE: illustrazione statica: cielo, montagne innevate, pista a corsie, corridore e ciclista
+   COLOUR and TYPE: blu elettrico dominante, giallo e verde lime d'accento, viola di supporto; Outfit + Inter
+   LAYOUT: banda hero blu, sezioni a bande alterne, tre servizi in evidenza, griglia di discipline, piè di pagina legale */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1826);--ink:light-dark(#13212c,#eef3f6);--soft:light-dark(#f1f5fb,#142235);--mut:light-dark(#4d5d69,#a9b8c3);--blue:#1957e6;--sky:#3d8bff;--yel:#ffc928;--lime:#2fb86a;--vio:#6b45f0;--teal:#0aa5b8;--line:light-dark(#dbe3ee,#253a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}h3{font-size:21px}
+a{color:inherit}p{max-width:68ch}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut)}
+html{scroll-padding-top:72px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--blue);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 21px Outfit,sans-serif;text-decoration:none}
+.logo svg{width:36px;height:36px;flex:none}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:99px}
+.nav a:hover{background:rgba(255,255,255,.16)}
+@media(max-width:760px){.top{position:static}.nav{width:100%}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Performance Lab ASD, inizio pagina">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M8 26a14 10 0 0 1 24-12" fill="none" stroke="#1957e6" stroke-width="4" stroke-linecap="round"/><path d="M10 30a12 8 0 0 1 22-10" fill="none" stroke="#ffc928" stroke-width="4" stroke-linecap="round"/><path d="M13 33a10 6 0 0 1 19-7" fill="none" stroke="#2fb86a" stroke-width="4" stroke-linecap="round"/></svg>
+   Performance Lab
+  </a>
+  <nav class="nav" aria-label="Sezioni">
+   <a href="#chi-siamo">Chi siamo</a><a href="#attivita">Attività</a><a href="#associarsi">Associarsi</a><a href="#organi">Organi</a><a href="#contatti">Contatti</a>
+  </nav>
+ </div>
+</header>
+
+<style>
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;letter-spacing:-.01em}
+.hero p{font-size:19px;margin:18px 0 26px;opacity:.95}
+.tag{display:inline-block;background:var(--yel);color:#13212c;font:700 14px Outfit,sans-serif;padding:6px 14px;border-radius:99px;margin-bottom:18px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none;background:#fff;color:#13212c}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.scene{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 24px 60px rgba(5,20,60,.35)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="top">
+ <div class="wrap">
+  <div>
+   <span class="tag">Associazione Sportiva Dilettantistica · Torino e Rivarolo Canavese</span>
+   <h1>Lo sport per tutti, ogni giorno</h1>
+   <p>Performance Lab è un'associazione sportiva dilettantistica senza scopo di lucro. Offriamo preparazione atletica su misura per corsa, trail, triathlon e sport invernali, corsi di guida motociclistica e un camp estivo per ragazzi, con istruttori qualificati.</p>
+   <div class="btns"><a class="btn" href="#attivita">Scopri le attività</a><a class="btn alt" href="#contatti">Contattaci</a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Illustrazione: montagne innevate, una pista di atletica, un corridore e un ciclista">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+    <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7fd6"/><stop offset="1" stop-color="#3d5fb8"/></linearGradient>
+    <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd18f"/><stop offset="1" stop-color="#2fb86a"/></linearGradient>
+    <clipPath id="cl"><rect width="640" height="460" rx="28"/></clipPath>
+   </defs>
+   <g clip-path="url(#cl)">
+    <rect width="640" height="460" fill="url(#sk)"/>
+    <circle cx="520" cy="92" r="44" fill="#ffc928"/>
+    <circle cx="520" cy="92" r="64" fill="#ffc928" opacity=".18"/>
+    <path d="M0 250 L110 120 L170 190 L260 80 L360 200 L430 140 L520 230 L640 150 L640 300 L0 300Z" fill="#8aa6e6"/>
+    <path d="M0 290 L90 180 L170 250 L280 130 L380 240 L470 170 L560 250 L640 200 L640 320 L0 320Z" fill="url(#mt)"/>
+    <path d="M280 130 L252 162 L266 158 L280 170 L294 156 L309 163Z M90 180 L70 205 L86 200 L98 210 L112 197Z M470 170 L448 196 L462 192 L474 202 L490 190Z" fill="#fff"/>
+    <path d="M0 300 C160 270 420 268 640 296 L640 460 L0 460Z" fill="url(#gr)"/>
+    <g fill="#1d7a4a" opacity=".55"><path d="M40 300 l14 -40 l14 40z"/><path d="M70 298 l11 -30 l11 30z"/><path d="M572 300 l14 -42 l14 42z"/><path d="M600 304 l11 -30 l11 30z"/></g>
+    <path d="M-40 460 C40 360 220 330 360 330 C500 330 600 350 700 380 L700 470 L-40 470Z" fill="#1957e6"/>
+    <g fill="none" stroke="#fff" stroke-width="2.5" opacity=".85">
+     <path d="M-10 460 C60 380 230 352 360 352 C490 352 600 370 700 398"/>
+     <path d="M30 470 C90 405 240 378 360 378 C480 378 590 394 700 420"/>
+     <path d="M80 480 C130 430 250 405 360 405 C470 405 580 420 700 444"/>
+    </g>
+    <ellipse cx="300" cy="372" rx="34" ry="6" fill="#06204f" opacity=".35"/>
+    <g transform="translate(300 290)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+     <circle cx="8" cy="0" r="11" fill="#13212c" stroke="none"/>
+     <path d="M-6 40 L-24 58 L-38 60 M-6 40 L12 54 L6 78" stroke="#13212c" stroke-width="8"/>
+     <path d="M5 13 L-6 40" stroke="#ffc928" stroke-width="12"/>
+     <path d="M3 20 L22 32 M3 20 L-16 28" stroke="#13212c" stroke-width="7"/>
+    </g>
+    <ellipse cx="470" cy="410" rx="48" ry="6" fill="#06204f" opacity=".35"/>
+    <g transform="translate(470 370)" stroke-linejoin="round" fill="none">
+     <circle cx="-28" cy="18" r="19" stroke="#13212c" stroke-width="5"/><circle cx="28" cy="18" r="19" stroke="#13212c" stroke-width="5"/>
+     <path d="M-28 18 L-4 18 L14 -4 L28 18 M-4 18 L-12 -8 M14 -4 L-14 -4" stroke="#fff" stroke-width="5"/>
+     <circle cx="12" cy="-34" r="10" fill="#13212c"/>
+     <path d="M6 -22 L-12 -6 L-4 16" stroke="#6b45f0" stroke-width="9" stroke-linecap="round"/>
+     <path d="M2 -18 L18 -4" stroke="#13212c" stroke-width="6" stroke-linecap="round"/>
+    </g>
+   </g>
+  </svg>
+ </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.goals{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.goals li{display:flex;gap:14px;align-items:flex-start;background:var(--soft);border-radius:16px;padding:16px 18px}
+.goals b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 15px Outfit,sans-serif}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="chi-siamo">
+ <div class="wrap">
+  <div>
+   <h2>Chi siamo</h2>
+   <p class="lead">Performance Lab nasce a Torino nel gennaio 2020 e dal 2021 è un'associazione sportiva dilettantistica. È affiliata ad ACSI, ente di promozione sportiva riconosciuto dal CONI.</p>
+   <p>La sede sociale è a Torino, in corso Galileo Ferraris 80. La sede operativa è a Rivarolo Canavese, in mezzo alla campagna e a un passo dalle montagne: il posto ideale per allenarsi. Le nostre attività si svolgono su tutto il territorio nazionale.</p>
+   <p>Non abbiamo scopo di lucro: ogni risorsa dell'associazione viene reinvestita nelle attività sportive. Crediamo nello sport come diritto di tutti, praticato in condizioni di uguaglianza e pari opportunità, con una struttura democratica in cui ogni socio ha gli stessi diritti e un voto.</p>
+  </div>
+  <ul class="goals">
+   <li><b style="background:var(--blue)">1</b><span>Promuovere lo sport dilettantistico come strumento di benessere fisico e mentale.</span></li>
+   <li><b style="background:var(--lime)">2</b><span>Organizzare e partecipare a manifestazioni sportive e ricreative, anche insieme ad altre realtà.</span></li>
+   <li><b style="background:var(--vio)">3</b><span>Formare, preparare e assistere gli atleti con istruttori qualificati.</span></li>
+   <li><b style="background:var(--teal)">4</b><span>Diffondere la cultura sportiva e favorire volontariato e associazionismo.</span></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.acts{background:var(--soft)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.fc{border-radius:24px;padding:26px;color:#fff;display:flex;flex-direction:column;gap:12px}
+.fc h3{font-size:26px}
+.fc p{margin:0;opacity:.96}
+.fc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.fc li{background:rgba(255,255,255,.2);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+.fc .when{margin-top:auto;font:700 15px Outfit,sans-serif}
+.fc.y{color:#13212c}.fc.y li{background:rgba(19,33,44,.1)}
+.sub{margin:48px 0 0;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:18px}
+.card{border-radius:18px;padding:20px;background:var(--bg);border-top:6px solid var(--c);display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:19px}
+.card p{margin:0;font-size:15px;color:var(--mut)}
+@media(max-width:900px){.feat{grid-template-columns:1fr}}
+</style>
+<section class="band acts" id="attivita">
+ <div class="wrap">
+  <h2>Le nostre attività</h2>
+  <p class="lead">Seguiamo atleti di ogni livello, dal primo allenamento alla gara di lunga distanza, e organizziamo corsi ed esperienze per adulti e ragazzi.</p>
+  <div class="feat">
+   <article class="fc" style="background:var(--blue)">
+    <h3>Preparazione atletica specifica</h3>
+    <p>Programmi di allenamento personalizzati e seguiti da un preparatore, mese per mese o per l'intera stagione.</p>
+    <ul><li>Running</li><li>Trail running</li><li>Triathlon</li><li>Ironman</li><li>Snowboard</li></ul>
+    <p>Corsi brevi di tecnica di corsa, analisi biomeccanica della corsa e posizionamento in bici da strada e gravel.</p>
+   </article>
+   <article class="fc" style="background:#13212c">
+    <h3>Corsi di guida motociclistica</h3>
+    <p>Tecniche di guida sicura per moto e scooter con istruttori qualificati, per ogni livello di esperienza.</p>
+    <ul><li>Manovre a bassa velocità</li><li>Strada e tornanti</li><li>Passeggero e carico</li><li>Pista e fuoristrada</li></ul>
+   </article>
+   <article class="fc y" style="background:var(--yel)">
+    <h3>Scoiattoli Camp</h3>
+    <p>Il nostro centro estivo sportivo per ragazzi: una settimana in montagna a Ceresole Reale, nel Parco del Gran Paradiso, tra sport, natura e vita di gruppo.</p>
+    <ul><li>Attività all'aperto</li><li>Escursioni</li><li>Sport di squadra</li></ul>
+    <span class="when">Edizioni 2025 e 2026 (20–26 luglio)</span>
+   </article>
+  </div>
+  <h3 class="sub">Discipline praticate</h3>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<style>
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 48px;border-left:4px solid var(--line);margin-left:22px}
+.steps li:last-child{border-color:transparent;padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:-24px;top:-4px;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 19px Outfit,sans-serif}
+.steps h3{margin-bottom:4px}.steps p{margin:0;color:var(--mut)}
+.note{margin-top:22px;background:var(--yel);color:#13212c;border-radius:16px;padding:16px 18px;font-size:15px}
+@media(max-width:820px){.join .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band join" id="associarsi">
+ <div class="wrap">
+  <div>
+   <h2>Come associarsi</h2>
+   <p class="lead">Può diventare socio chiunque condivida le finalità dell'associazione. L'iscrizione non ha scadenza, e si può recedere in qualsiasi momento con una comunicazione scritta.</p>
+   <div class="note">Per i minori il modulo di tesseramento va firmato da chi esercita la responsabilità genitoriale.</div>
+  </div>
+  <ol class="steps">
+   <li><h3>Presenta la domanda</h3><p>Scrivici o passa in sede: ti diamo il modulo di adesione e il modulo di tesseramento ACSI.</p></li>
+   <li><h3>Il consiglio la valuta</h3><p>L'organo di amministrazione decide sull'ammissione con criteri non discriminatori. In caso di rifiuto riceverai una risposta motivata entro 60 giorni.</p></li>
+   <li><h3>Versa la quota annuale</h3><p>L'importo è stabilito ogni anno dagli organi dell'associazione. Chiedici la quota in vigore.</p></li>
+   <li><h3>Porta il certificato medico</h3><p>Per praticare serve il certificato di idoneità sportiva, agonistica o non agonistica secondo l'attività.</p></li>
+   <li><h3>Partecipa</h3><p>Da socio puoi allenarti, votare in assemblea dopo tre mesi di iscrizione e candidarti alle cariche sociali.</p></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.org{background:var(--soft)}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:26px}
+.person{background:var(--bg);border-radius:18px;padding:18px;display:flex;align-items:center;gap:14px}
+.av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 19px Outfit,sans-serif}
+.person b{display:block;font-family:Outfit,sans-serif;font-size:18px;line-height:1.2}
+.person span{color:var(--mut);font-size:14px}
+.docs{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mut);font-size:15px}
+</style>
+<section class="band org" id="organi">
+ <div class="wrap">
+  <h2>Consiglio direttivo</h2>
+  <p class="lead">L'assemblea dei soci elegge il consiglio direttivo, che resta in carica cinque anni e amministra l'associazione.</p>
+  <div class="people" id="people"></div>
+  <div class="docs"><span>Statuto approvato dall'assemblea il 9 ottobre 2023</span><span>Lo statuto è disponibile per i soci su richiesta</span></div>
+ </div>
+</section>
+
+<style>
+.contact{background:#0f1d33;color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.contact .lead{color:#c3d0e0}
+.rows{display:grid;gap:12px}
+.row{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.07);border-radius:16px;padding:16px 18px;text-decoration:none}
+a.row:hover{background:rgba(255,255,255,.13)}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.ic svg{width:22px;height:22px}
+.row small{display:block;color:#a9b8c3;font-size:13px}
+.row strong{font-weight:600;overflow-wrap:anywhere}
+.mapbox{border-radius:22px;background:var(--blue);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:260px;position:relative;overflow:hidden}
+.mapbox svg.gbg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.mapbox>*{position:relative}
+.mapbox h3{font-size:28px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contatti">
+ <div class="wrap">
+  <div>
+   <h2>Contatti</h2>
+   <p class="lead">Per informazioni sulle attività, sull'iscrizione o per una prova, scrivici o chiamaci.</p>
+   <div class="rows">
+    <a class="row" href="mailto:performancelab.ets@gmail.com"><span class="ic" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><strong>performancelab.ets@gmail.com</strong></span></a>
+    <a class="row" href="tel:+393356635513"><span class="ic" style="background:var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Telefono</small><strong>335 663 5513</strong></span></a>
+    <div class="row"><span class="ic" style="background:var(--yel)"><svg viewBox="0 0 24 24" fill="none" stroke="#13212c" stroke-width="2"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><small>Sede operativa</small><strong>Rivarolo Canavese (TO)</strong></span></div>
+    <div class="row"><span class="ic" style="background:var(--vio)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6"/></svg></span><span><small>Sede sociale</small><strong>Corso Galileo Ferraris 80, presso Centro Fisiorom, 10129 Torino</strong></span></div>
+   </div>
+  </div>
+  <div class="mapbox">
+   <svg class="gbg" aria-hidden="true"><defs><pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/><path d="M-10 200 L700 40" stroke="#fff" stroke-width="10"/></svg>
+   <div><h3>Ci alleniamo in Canavese, e in tutta Italia</h3><p style="margin:8px 0 0;opacity:.95">La sede operativa è a Rivarolo Canavese, tra campagna e montagne. Le attività si svolgono su tutto il territorio nazionale.</p></div>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rivarolo+Canavese+TO" style="align-self:flex-start">Apri in Google Maps</a>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{background:#091322;color:#a9b8c3;font-size:14px;padding-block:28px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.foot b{color:#fff;font-family:Outfit,sans-serif;font-size:16px}
+</style>
+<footer class="band foot">
+ <div class="wrap">
+  <div><b>Performance Lab – Associazione Sportiva Dilettantistica</b><br>Sede sociale: Corso Galileo Ferraris 80, 10129 Torino · Sede operativa: Rivarolo Canavese (TO)</div>
+  <div>Codice fiscale 97854810013 · Partita IVA 12265000013<br>Affiliata ACSI, codice 119627</div>
+ </div>
+</footer>
+
+<script>
+{
+const acts=[
+ ['Preparazione atletica e fitness','Allenamento funzionale, cross training, cardio fitness, indoor cycling e rowing, ginnastica.','var(--blue)'],
+ ['Corsa e trail','Running su strada, corsa campestre, trail, nordic walking, escursionismo.','var(--sky)'],
+ ['Triathlon e duathlon','Triathlon, duathlon e aquathlon, fino alle distanze Ironman.','var(--vio)'],
+ ['Ciclismo','Strada, gravel, mountain bike, cicloamatoriale e cicloturismo.','var(--lime)'],
+ ['Nuoto','Nuoto in piscina e in acque libere.','var(--teal)'],
+ ['Sport invernali e d’acqua','Sci, snowboard, sci nautico e wakeboard.','#3d7bd9'],
+ ['Motociclismo','Mototurismo, pista, motocross, enduro, supermotard, moto d’epoca.','#13212c'],
+ ['Sport di squadra e da combattimento','Pallavolo, pallacanestro, karate e difesa personale.','var(--yel)']
+];
+document.getElementById('grid').innerHTML=acts.map(([t,d,c])=>`<article class="card" style="--c:${c}"><h3>${t}</h3><p>${d}</p></article>`).join('');
+const ppl=[['Luca Angelo Ponchia','Presidente','var(--blue)'],['Alessandro Bottani','Vicepresidente','var(--vio)'],['Silvana Magnino','Tesoriera','var(--lime)'],['Loris Reale','Consigliere','var(--teal)'],['Giada Felicelli','Consigliera','#3d7bd9']];
+document.getElementById('people').innerHTML=ppl.map(([n,r,c])=>{const w=n.split(' ');return `<div class="person"><span class="av" style="background:${c}">${w[0][0]+w[w.length-1][0]}</span><span><b>${n}</b><span>${r}</span></span></div>`}).join('');
+}
+</script>
+</body>
+</html>
